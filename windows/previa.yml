@@ -1,0 +1,13 @@
+version: 0.9.0-previa.4
+files:
+  - url: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-previa.4-win.exe
+    sha512: LTP1EjuVXaG48duyZxdPcNsE0XTAwyt3cDxeMyvBM6StwyH0d4UqmJ0qO+2lFUi/tEDckNwj9PJI7KbZkxdwHw==
+    size: 394287733
+path: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-previa.4-win.exe
+sha512: LTP1EjuVXaG48duyZxdPcNsE0XTAwyt3cDxeMyvBM6StwyH0d4UqmJ0qO+2lFUi/tEDckNwj9PJI7KbZkxdwHw==
+releaseDate: '2026-12-25T21:01:50.687Z'
+releaseNotes: |-
+  - As quatro terras estão completas
+  - O duelo com o rival ficou justo
+  - A primeira caçada tem lugar certo
+  - O jogo se atualiza sozinho a partir desta prévia
