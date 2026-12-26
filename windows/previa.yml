@@ -1,13 +1,13 @@
-version: 0.9.0-previa.5
+version: 0.9.0-previa.6
 files:
-  - url: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-previa.5-win.exe
-    sha512: QSw1qDMb9PacZYOiDGz58IDb3MR9eIO6JwO+0Vnr+DiF/gWT2GUDsN3kLh2nAE+dp12eZ70I4AQ5LWDtkbT4Gg==
-    size: 394763930
-path: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-previa.5-win.exe
-sha512: QSw1qDMb9PacZYOiDGz58IDb3MR9eIO6JwO+0Vnr+DiF/gWT2GUDsN3kLh2nAE+dp12eZ70I4AQ5LWDtkbT4Gg==
-releaseDate: '2026-12-26T00:27:10.959Z'
+  - url: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-previa.6-win.exe
+    sha512: n46jBkw3Lvt2ZGyE7kN2tB94y6VBln2fKpG+zEtbjvesgLUeSBzCURyPAoSbJfAU0xDBIceGEtAuJs5gfQcaPA==
+    size: 389438544
+path: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-previa.6-win.exe
+sha512: n46jBkw3Lvt2ZGyE7kN2tB94y6VBln2fKpG+zEtbjvesgLUeSBzCURyPAoSbJfAU0xDBIceGEtAuJs5gfQcaPA==
+releaseDate: '2026-12-26T01:37:44.259Z'
 releaseNotes: |-
-  - Montaria que vai embora
-  - Barra de habilidades completa
-  - Vinte e quatro técnicas novas, seis por elemento
-  - Montaria voadora só a partir do nível 20
+  - Quatro montarias voadoras novas
+  - Elas também vivem no chão
+  - Aviso no chão no jeito de cada elemento
+  - Personagem de teste no nível 22
