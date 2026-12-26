@@ -6,6 +6,10 @@ Jogo 3D de mundo aberto para computador. Você escolhe **Água, Terra, Fogo ou A
 
 ### [Baixar os 4 Elementos 0.9.0 para Windows](https://github.com/Indenpy/os-4-elementos-baixar/raw/refs/heads/main/windows/Os-4-Elementos-0.9.0-win.exe?download=) (371 MB)
 
+### [Baixar a 0.10.0, prévia 1](https://github.com/Indenpy/os-4-elementos-baixar/raw/refs/heads/main/windows/Os-4-Elementos-0.10.0-previa.1-win.exe?download=) (393 MB)
+
+É a versão mais nova, para testar. Quem já tem o jogo não precisa baixar: em **Opções**, ligue **Receber as prévias** e clique em **Procurar atualização**. Ela entra no lugar da versão instalada, e a jornada continua.
+
 ## Instalar
 
 1. Abra o arquivo que baixou e siga o instalador.

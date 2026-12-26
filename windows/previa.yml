@@ -1,13 +1,13 @@
-version: 0.9.0
+version: 0.10.0-previa.1
 files:
-  - url: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-win.exe
-    sha512: KvGcGJ5qe1Bu6Mix64FpBIh7g9RsEaXqAu494kj6auBgJNJe4yCbcJIdcpcktDVyFE58smu3cO/PRtQhVBGjWQ==
-    size: 389461189
-path: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-win.exe
-sha512: KvGcGJ5qe1Bu6Mix64FpBIh7g9RsEaXqAu494kj6auBgJNJe4yCbcJIdcpcktDVyFE58smu3cO/PRtQhVBGjWQ==
-releaseDate: '2026-12-26T05:14:41.245Z'
+  - url: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.10.0-previa.1-win.exe
+    sha512: XRb4ODmebO8+7K1Z600uPGbxu7csdu0ArzU4ZsyWcvFUGzXn1Je7fH+AzLEbyRQgmtmoOgzcLkl33+FO6pvYJw==
+    size: 412044677
+path: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.10.0-previa.1-win.exe
+sha512: XRb4ODmebO8+7K1Z600uPGbxu7csdu0ArzU4ZsyWcvFUGzXn1Je7fH+AzLEbyRQgmtmoOgzcLkl33+FO6pvYJw==
+releaseDate: '2026-12-26T09:56:04.425Z'
 releaseNotes: |-
-  - Quatro terras natais
-  - Dez técnicas para cada povo
-  - Quatro montarias voadoras
-  - O mundo cresceu
+  - Companheiros de luta
+  - Golpes combinados
+  - A primeira masmorra: Cisterna Afundada
+  - Quarenta missões com os companheiros
