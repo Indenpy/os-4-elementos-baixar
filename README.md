@@ -4,7 +4,7 @@ Jogo 3D de mundo aberto para computador. Você escolhe **Água, Terra, Fogo ou A
 
 ## Baixar
 
-### [Baixar a 0.9.0, prévia 4](https://github.com/Indenpy/os-4-elementos-baixar/raw/refs/heads/main/windows/Os-4-Elementos-0.9.0-previa.4-win.exe?download=) (376 MB)
+### [Baixar a 0.9.0, prévia 5](https://github.com/Indenpy/os-4-elementos-baixar/raw/refs/heads/main/windows/Os-4-Elementos-0.9.0-previa.5-win.exe?download=) (376 MB)
 
 É a versão mais nova, para testar. Ela se instala ao lado da versão final, com a jornada separada e o ícone **Os 4 Elementos (prévia 0.9)**.
 
@@ -27,13 +27,17 @@ Quando sair uma versão nova, o jogo avisa ao abrir e se atualiza. A sua jornada
 | Câmera | Mouse |
 | Golpe | Botão esquerdo do mouse |
 | Defender | Botão direito do mouse |
-| Técnicas | 1, 2, 3, 4 |
+| Técnicas da barra | 1 a 9, 0, - e = |
+| Aprender técnicas e arrumar a barra | K |
+| Soltar o mouse para clicar na barra | Segurar Alt |
 | Pular | Espaço |
 | Esquivar | Q |
 | Travar no inimigo | F |
 | Falar e meditar | E |
-| Montaria de chão | R |
-| Montaria voadora | T |
+| Montar e descer: a de chão | R |
+| Montar e descer: a voadora, a partir do nível 20 | T |
+| Bastão-asa, só para o povo do Ar | V |
+| Chamar a montaria e mandar embora | C |
 | Mapa | M |
 | Tela cheia ou janela | F11 |
 | Pausa | Esc |
