@@ -1,13 +1,13 @@
-version: 0.9.0-previa.6
+version: 0.9.0
 files:
-  - url: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-previa.6-win.exe
-    sha512: n46jBkw3Lvt2ZGyE7kN2tB94y6VBln2fKpG+zEtbjvesgLUeSBzCURyPAoSbJfAU0xDBIceGEtAuJs5gfQcaPA==
-    size: 389438544
-path: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-previa.6-win.exe
-sha512: n46jBkw3Lvt2ZGyE7kN2tB94y6VBln2fKpG+zEtbjvesgLUeSBzCURyPAoSbJfAU0xDBIceGEtAuJs5gfQcaPA==
-releaseDate: '2026-12-26T01:37:44.259Z'
+  - url: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-win.exe
+    sha512: KvGcGJ5qe1Bu6Mix64FpBIh7g9RsEaXqAu494kj6auBgJNJe4yCbcJIdcpcktDVyFE58smu3cO/PRtQhVBGjWQ==
+    size: 389461189
+path: https://media.githubusercontent.com/media/Indenpy/os-4-elementos-baixar/main/windows/Os-4-Elementos-0.9.0-win.exe
+sha512: KvGcGJ5qe1Bu6Mix64FpBIh7g9RsEaXqAu494kj6auBgJNJe4yCbcJIdcpcktDVyFE58smu3cO/PRtQhVBGjWQ==
+releaseDate: '2026-12-26T05:14:41.245Z'
 releaseNotes: |-
-  - Quatro montarias voadoras novas
-  - Elas também vivem no chão
-  - Aviso no chão no jeito de cada elemento
-  - Personagem de teste no nível 22
+  - Quatro terras natais
+  - Dez técnicas para cada povo
+  - Quatro montarias voadoras
+  - O mundo cresceu
